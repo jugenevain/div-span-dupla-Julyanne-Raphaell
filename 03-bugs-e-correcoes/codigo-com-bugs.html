@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Código com Bugs Intencionais</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+        }
+
+        /* BUG 3: Seletor de CSS com erro de digitação. No HTML, a classe é "caixa-bloco". */
+        .caixa-bloka {
+            background-color: lightcoral;
+            padding: 20px;
+            border: 1px solid darkred;
+            margin-top: 20px;
+        }
+
+        .texto-inline {
+            background-color: lightgoldenrodyellow;
+            border: 1px solid goldenrod;
+            padding: 5px;
+            
+            /* BUG 1: width não funciona em elementos inline puros. */
+            width: 400px; 
+            
+            /* BUG 2: margin-top não empurra outros blocos em elementos inline. */
+            margin-top: 50px; 
+        }
+
+        /* BUG 4: Forçando um DIV a se comportar como inline, o que quebra o layout esperado. */
+        .caixa-bloco {
+            display: inline;
+        }
+    </style>
+</head>
+<body>
+    <h1>Página de Demonstração de Bugs</h1>
+    
+    <div class="caixa-bloco">
+        Este é um DIV. Ele deveria ser um bloco e ficar abaixo do título, 
+        mas algo no CSS está o forçando a se comportar como inline. Além disso,
+        seu estilo de fundo e borda não está sendo aplicado por causa de outro erro.
+    </div>
+    
+    <p>
+        Abaixo, temos um texto com um <span class="texto-inline">elemento SPAN</span>. 
+        Tentamos aplicar uma largura (width) e uma margem no topo (margin-top) nele, mas não funcionou como esperado.
+    </p>
+
+</body>
+</html>

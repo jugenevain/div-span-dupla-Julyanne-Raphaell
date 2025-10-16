@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Código com Bugs Corrigidos</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+    }
+
+    /* ✅ Correção do seletor: nome da classe agora corresponde ao HTML */
+    .caixa-bloco {
+      background-color: lightcoral;
+      padding: 20px;
+      border: 1px solid darkred;
+      margin-top: 20px;
+      display: block; /* ✅ Mantém o comportamento natural de DIV */
+    }
+
+    /* ✅ Correções para SPAN: permite largura e margem vertical */
+    .texto-inline {
+      background-color: lightgoldenrodyellow;
+      border: 1px solid goldenrod;
+      padding: 5px;
+
+      /* ✅ width agora funciona com display inline-block */
+      width: 115px;
+
+      /* ✅ margin-top agora afeta o layout */
+      margin-top: 50px;
+
+      display: inline-block; /* ✅ necessário para aplicar dimensões e margens */
+    }
+  </style>
+</head>
+<body>
+  <h1>Página de Demonstração Corrigida</h1>
+
+  <!-- ✅ DIV com estilo aplicado corretamente -->
+  <div class="caixa-bloco">
+    Este é um DIV. Ele é um elemento block-level, ocupa toda a largura disponível e aparece abaixo do título. 
+    Seu fundo e borda agora estão visíveis, e o layout está como esperado.
+  </div>
+
+  <p>
+    Abaixo, temos um texto com um <span class="texto-inline">elemento SPAN</span>. 
+    Agora ele aceita largura e margem superior porque usamos <code>display: inline-block</code>.
+  </p>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIV x SPAN</title>
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    /* Cartões */
+    .card-container {
+      display: flex;
+      justify-content: space-around;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background-color: #fff;
+      padding: 20px;
+      border: 5px solid #0077cc; /* Borda azul */
+      margin: 15px;
+      width: 250px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+      outline: 2px dashed red; /* Representa a margem */
+    }
+
+    .block-span {
+      display: block;
+      width: 200px;
+      height: 60px;
+      background-color: #e0f7fa;
+      margin: 10px auto;
+      line-height: 60px;
+      text-align: center;
+      border: 2px dashed #00796b;
+    }
+
+    .icon {
+      font-size: 40px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    .highlight {
+      color: #0077cc;
+      font-weight: bold;
+    }
+
+    /* SPANs com inline-block */
+    .inline-block-group {
+      text-align: center;
+    }
+
+    .info-box {
+      display: inline-block;       /* Permite largura/altura e mantém na mesma linha */
+      width: 100px;
+      height: 40px;
+      line-height: 40px;
+      margin: 5px;
+      background-color: #dcedc8;
+      border: 1px solid #8bc34a;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    /* Seção comparativa */
+    .layout-demo {
+      margin: 40px auto;
+      max-width: 800px;
+      padding: 20px;
+      background-color: #f9f9f9;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .layout-demo h2 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .layout-demo .legend {
+      text-align: center;
+      font-size: 0.95em;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .columns {
+      display: flex;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .left-column {
+      flex: 1;
+    }
+
+    .block-box {
+      display: block;
+      background-color: #d1e7dd;
+      border: 2px solid #0f5132;
+      padding: 15px;
+      margin-bottom: 10px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .right-column {
+      flex: 1;
+      display: flex;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .inline-box {
+      display: inline;
+      background-color: #fce5cd;
+      border: 2px solid #b45f06;
+      padding: 10px 15px;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Comparativo</h1>
+    
+  </header>
+
+
+    <!-- Seção comparativa: DIVs empilhadas vs SPANs em linha -->
+    <section class="layout-demo">
+      <h2>Block vs Inline</h2>
+      <p class="legend">À esquerda, DIVs empilhadas (block-level); à direita, SPANs lado a lado (inline-level).</p>
+
+      <div class="columns">
+        <div class="left-column">
+          <div class="box block-box">DIV 1</div>
+          <div class="box block-box">DIV 2</div>
+          <div class="box block-box">DIV 3</div>
+        </div>
+
+        <div class="right-column">
+          <span class="box inline-box">SPAN A</span>
+          <span class="box inline-box">SPAN B</span>
+          <span class="box inline-box">SPAN C</span>
+          <span class="box inline-box">SPAN D</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Feito com HTML e CSS puro</p>
+  </footer>
+</body>
+</html>
